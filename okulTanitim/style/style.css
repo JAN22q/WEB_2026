@@ -1,12 +1,11 @@
 #okul{
     border: 2px solid black;
     margin: 10px auto;
-    height: 500px;
+    height: 1700px;
     width: 80%;
     padding: 5px;
     background-color: lightgray;
-    border-top-left-radius: 10px;
-    border-top-right-radius: 10px;
+    border-radius:10px;
 
 }
 
@@ -45,15 +44,59 @@ nav>a:visited{
 }
 
 #karsilama{
-    background-color: rgba(255, 255, 255, 0.89);
+    border-radius:10px;
+    background-color: white;
     padding: 15px;
-    border-radius: 10px;
-    width: 96%;
     margin: 15px auto;
+    width:96%;
+    font-size: 26px;
+}
+h2{
+    margin-bottom:10px;
+        margin-top:0;
+    color:rgb(32, 32, 184);}
+#karsilama>div{    
+    display: flex;
+    align-items: center;
+    gap: 15px;}
+#karsilama>div>img{
+    width:250px;
+    border-radius: 20px;}
+
+    #alanlar{  border-radius:10px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width:96%;
+    font-size: 26px;}
+#alanlar>div{
+    display: flex;
+    align-items: center;
+    gap: 55px;
+}
+#alanlar>div>div>img{
+    width:100%;
+    border-radius: 20px;}
+
+
+img:hover{
+    scale: 1.02;
 }
 
-#karsilama>img{
-    width:250px;
-    border-radius: 20px;
+#duyurular{
+    border-radius:10px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width:96%;
+    font-size: 26px;
+}
 
+#kulup{
+    border-radius:10px;
+    background-color: white;
+    padding: 15px;
+    margin: 15px auto;
+    width:96%;
+    font-size: 26px;
 }
