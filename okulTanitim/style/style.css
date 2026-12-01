@@ -5,7 +5,8 @@
     width: 80%;
     padding: 5px;
     background-color: lightgray;
-    
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
 
 }
 
@@ -30,6 +31,7 @@ nav>a{text-decoration: none;
     color: white;
     font-size: 18px;
     margin-right: 10px;
+    
 }
 
 nav>a:hover{
@@ -40,4 +42,18 @@ nav>a:active{
 }
 nav>a:visited{
     color: rgb(255, 255, 255); font-size:18px;
+}
+
+#karsilama{
+    background-color: rgba(255, 255, 255, 0.89);
+    padding: 15px;
+    border-radius: 10px;
+    width: 96%;
+    margin: 15px auto;
+}
+
+#karsilama>img{
+    width:250px;
+    border-radius: 20px;
+
 }
