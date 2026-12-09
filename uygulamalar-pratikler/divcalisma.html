@@ -2,42 +2,44 @@
 <html>
     <style>
         @media screen and (max-width: 1200px) {
-            #div1{display:block;}
-            #div2{display:block;}
-            #div3{display:block;}
-            #div4{display:block;}
+            #div1{display:flex;}
+            #div2{display:flex;}
+            #div3{display:flex;}
+            #div4{display:flex;}
         }
         @media screen and (max-width: 1000px) {
-            #div1{display:block;}
-            #div2{display:block;}
-            #div3{display:block;}
+            #div1{display:flex;}
+            #div2{display:flex;}
+            #div3{display:flex;}
             #div4{display:none;}
         }
         @media screen and (max-width: 800px) {
-            #div1{display:block;}
-            #div2{display:block;}
+            #div1{display:flex;}
+            #div2{display:flex;}
             #div3{display:none;}
             #div4{display:none;}
         }
         @media screen and (max-width: 600px) {
-            #div1{display:block;}
+            #div1{display:flex;}
             #div2{display:none;}
             #div3{display:none;}
             #div4{display:none;}
         }
 
         div {
-            align-items: center;
-            display:flex;
-            justify-content: center;
             border:5px solid black;
-            margin: 0 auto;
-            padding:20px;
-            box-sizing: border-box;
+            width:60%;
+            margin:auto;
+            height:65%;
+            display:flex;
+            align-items: center;
         }
 
-        body{
-            background-color: rgb(211, 236, 199);
+        body{background-color: cornsilk;
+            display:flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
         }
 
 
