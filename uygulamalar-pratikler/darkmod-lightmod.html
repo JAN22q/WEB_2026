@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            function darkmod(){
+                document.getElementsByTagName("body")[0].style.color="white";
+                document.getElementsByTagName("body")[0].style.backgroundColor="#888888";
+                document.getElementById("yazi")[0].innerText="Şu an dark moddasınız"
+            }
+
+            function lightmod(){
+                document.getElementsByTagName("body")[0].style.color="black";
+                document.getElementsByTagName("body")[0].style.backgroundColor="white";
+                document.getElementById("yazi")[0].innerText="Şu an light moddasınız"
+            }
+        </script>
+        Karabük Mesleki ve Teknik Anadolu Lisesi
+        <button type="button" onclick="darkmod()">Dark mod</button>
+        <button type="button" onclick="lightmod()">Light mod</button>
+        <span id="yazi">Şu an light moddasınız</span>
+    </body>
+</html>
