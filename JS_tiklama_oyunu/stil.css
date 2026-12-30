@@ -1,0 +1,13 @@
+body{background-color: rgba(51, 40, 82, 0.541);}
+
+.baslik{
+    font-size: 40px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container{
+    width:400px;
+    height: 300px;
+    border: 2px solid rgb(93, 25, 170);
+    background-color: rgb(80, 56, 145);
+}
